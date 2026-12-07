@@ -60,7 +60,7 @@ export const socialCards: SocialCard[] = [
                 link: "https://bsky.app/profile/enderdev.bsky.social"
             }
         ],
-        avatar: "https://cdn.bsky.app/img/avatar/plain/did:plc:qxv7ouhu6dghoojh4tj4lntf/bafkreidw5yojcjfhjdro6mecf5fb3vkfp23t4jpud4esv2qnld4wmzfzhm@jpeg"
+        avatar: "https://cdn.bsky.app/img/avatar/plain/did:plc:qxv7ouhu6dghoojh4tj4lntf/bafkreidctjioethdyhxgota6l5km4ijkloduq5gia3m5wfy62qnaaavnwy"
 
     },
     {
